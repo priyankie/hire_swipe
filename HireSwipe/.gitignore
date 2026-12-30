@@ -1,0 +1,8 @@
+/app/config.local.php
+/uploads/*
+!/uploads/.htaccess
+!/uploads/profiles/
+!/uploads/logos/
+!/uploads/cvs/
+!/uploads/tickets/
+.DS_Store

@@ -1,0 +1,7 @@
+HIRESWIPE QUICK INSTALL
+1. Extract this folder into your Apache web root (XAMPP: htdocs).
+2. Start Apache and MySQL.
+3. Import database/hireswipe.sql in phpMyAdmin.
+4. Copy app/config.php to app/config.local.php and set DB credentials.
+5. Open http://localhost/HireSwipe/ and register your own account.
+No demo accounts or demo passwords are included.
